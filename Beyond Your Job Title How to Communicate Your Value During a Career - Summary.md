@@ -81,4 +81,4 @@ This will help in career transition, consulting, starting own venture, moving to
 
 ---
 
-**Note:** The free transcription tool transcribed only the first 30 minutes, so this summary is based on that part only. For the full 58 minutes, an Unlimited version will be required.
+
